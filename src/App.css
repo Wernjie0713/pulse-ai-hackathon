@@ -1,0 +1,28 @@
+/* Mobile-First Responsive Design */
+/* Optimized for screenshots in DevTools Responsive Design Mode */
+
+/* Global container - mobile first */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Smooth Transitions */
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Desktop - center content with max width */
+@media (min-width: 768px) {
+  .mobile-page {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
+
+/* Ensure full width on mobile */
+@media (max-width: 767px) {
+  body, #root {
+    overflow-x: hidden;
+  }
+}
